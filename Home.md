@@ -2,6 +2,8 @@ Team name: The Scripts
 
 Members:
 Pascua, Camilo Joshua
+Pulido, Teofilo Jr.
+Rejesus, Jayvee
 Tabon, Zerhlan
 
 Mobile App:
